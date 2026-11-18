@@ -1,3 +1,10 @@
+- Fach: SYTB
+- Thema: Substitution Command
+- Name: Ilijas Petricevic
+- Klasse: 3AHITS
+- Datum der Übung (zu Beginn): 04.11.2026
+- Link zur Aufgabenstellung: https://github.com/HTL-Braunau-probst/SYTB-3-LAB-AHITS24/blob/main/0302_cmdsubst_ue.md
+
 ## Übung (Tage bis zum Ball)
 Schreibe ein Shell-Skript das die Anzahl der Tage bis zum HTL Ball ermittelt. Das Datum des Balls soll am Anfang des Skripts in einer Variable stehen. Die Ausgabe soll in der folgenden Form sein:
 ```
