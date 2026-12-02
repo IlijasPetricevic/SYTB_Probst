@@ -54,7 +54,8 @@ Schreibe ein Skript, das den Namen eines Verzeichnisses als Argument übernimmt.
 
 [ -d "$1" ] && echo "Verzeichnis existiert bereits" && ls "$1" || mkdir "$1"
 ```
-- -d = Prüft ob der Pfad ein Verzeichnis ist
+- -d = Prüft ob der Pfad ein Verzeichnis ist<br>
+**Das wurde mit KI herausgefunden**
 
 **Im Terminal**
 ```sh
@@ -87,7 +88,8 @@ awk -F',' -v min="$2" -v max="$3" '$3 >= min && $3 <= max' "$1"
 ```
 - awk = Dateien zeilenweise durchsuchen,filtern und bearbeiten
 - -F',' = Legt das Komma als Spaltentrenner fest
-- -v = Um Variablen von außen an das awk zu übergeben
+- -v = Um Variablen von außen an das awk zu übergeben<br>
+**Das alles wurde mit KI herausgefunden**
 
 **Im Terminal**
 ```sh
