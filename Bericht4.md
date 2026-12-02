@@ -1,5 +1,5 @@
 - Fach: SYTB
-- Thema: 0501_test.md
+- Thema: [0502_test_ue](https://github.com/HTL-Braunau-probst/SYTB-3-LAB-AHITS24/blob/main/0502_test_ue.md)
 - Name: Ilijas Petricevic
 - Klasse: 3AHITS
 - Datum der Übung (zu Beginn): 01.12.2026
