@@ -1,9 +1,8 @@
 - Fach: SYTB
-- Thema: test command
+- Thema: 0501_test.md
 - Name: Ilijas Petricevic
 - Klasse: 3AHITS
 - Datum der Übung (zu Beginn): 01.12.2026
-- Link zur Aufgabenstellung: https://github.com/HTL-Braunau-probst/SYTB-3-LAB-AHITS24/blob/main/0502_test_ue.md
 
 ## Übung (Datei zu groß V1)
 Schreibe ein Skript, das einen Dateinamen als Argument übernimmt. Hat die Datei mehr als 100 Bytes, soll der Text Datei ist zu groß ausgegeben werden.
