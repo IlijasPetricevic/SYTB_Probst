@@ -1,3 +1,9 @@
+# Arbeitsbericht vom 03.12.2026
+- Name: Ilijas Petricevic
+- Klasse: 3AHITS
+- Fach: ITSE
+- Thema: [Bilder verorten](https://www.franzmatejka.at/htl/doc/ITSI_3/OSINT/01-Searchlight/imint.html)
+
 ## Übung  1.1 (Straßenname)
 **Lösung:** 
 - sl{carnaby street} <br>
