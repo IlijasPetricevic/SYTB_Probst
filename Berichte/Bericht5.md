@@ -102,6 +102,6 @@ fi
 **In Terminal**
 ```sh
 chmod +x makedir.sh
-echo -n "Test" > datei.txt
+echo -n "IF Uebung" > datei.txt
 ./checkhash.sh datei.txt 32e118ebc71cd84c58bdc61e01179d0bec87bd406c80e8baa9d68f097af162d8
 ```
