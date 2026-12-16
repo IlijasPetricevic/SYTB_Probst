@@ -1,5 +1,5 @@
 - Fach: SYTB
-- Thema: [0601_if.md]https://github.com/HTL-Braunau-probst/SYTB-3-LAB-AHITS24/blob/main/0601_if.md
+- Thema: [0601_if.md](https://github.com/HTL-Braunau-probst/SYTB-3-LAB-AHITS24/blob/main/0601_if.md)
 - Name: Ilijas Petricevic
 - Klasse: 3AHITS
 - Datum der Übung (zu Beginn): 16.12.2026
@@ -22,20 +22,24 @@ then
 elif [ "$2" -gt "$1" ]
 then
 	echo "$2 ist größer als $1"
+else
+	echo "Gleich groß"
 fi
 ```
 
 **In Terminal:**
 ```sh
 chmod +x max.sh
-./max.sh 5 1
-./max.sh 1 6
+./max.sh 1 2
+./max.sh 2 2
+./max.sh 2 1
 ```
 
 **Ausgabe:**
 ```
-5 ist größer als 1
-6 ist größer als 1
+2
+Gleich groß
+2
 ```
 
 ## Übung (Directory)
@@ -157,5 +161,29 @@ else
 	nl -ba "$1" > temp.txt
 	mv temp.txt "$1"
 fi
+```
+- -f = Prüft ob die Datei existiert
+- -r = Prüft ob die Datei lesbasr ist
+- -s = Prüft ob die Datei einen Inhalt hat
+- nl -ba = nummeriert alle Zahlen
+
+**In Terminal:**
+```sh
+chmod +x number.sh
+./number.sh notexistent.txt
+touch leer.txt
+./number.sh leer.txt
+echo "Test" > gesperrt.txt
+chmod 000 gesperrt.txt
+./number.sh gesperrt.txt
+./number.sh test3.txt //Inhalt = bbb eins; ccc zwei; aaa drei;
+```
+
+**Ausgabe:**
+```
+Datei existiert nicht
+Datei ist leer
+Datei nicht lesbar
+//Inhalt = 1 bbb eins; 2 ccc zwei; 3 aaa drei;
 ```
 
