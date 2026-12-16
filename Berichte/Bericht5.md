@@ -91,17 +91,56 @@ Teste das Skript: Erzeuge mit echo -n "IF Uebung" > datei.txt eine Datei (Hash s
 if [ ! -f "$1" ]
 then
 	echo "Datei existiert nicht"
-elif [ "$(sha256sum) "$1" | cut -d ' ' -f 1)" = "$2" ]
+elif [ "$(sha256sum $1) | cut -d ' ' -f 1)" = "$2" ]
 then
 	echo "Datei ist unverändert"
 else
 	echo "Datei wurde verändert"
 fi
 ```
+- sha256sum = Summe des SHA256 Hash
+- cut -d ' ' -f 1 = Ausgabe vom Hash 
 
-**In Terminal**
+**In Terminal:**
 ```sh
 chmod +x makedir.sh
+./checkhash.sh datei.txt 32e118ebc71cd84c58bdc61e01179d0bec87bd406c80e8baa9d68f097af162d8
 echo -n "IF Uebung" > datei.txt
 ./checkhash.sh datei.txt 32e118ebc71cd84c58bdc61e01179d0bec87bd406c80e8baa9d68f097af162d8
+echo -n "IF UebungTest" > datei.txt
+```
+
+**Ausgabe:**
+```
+Datei existiert nicht
+Datei ist unverändert
+Datei wurde geändert
+```
+
+## Challenge: Übung (Number Lines V1)
+Schreibe ein Skript number.sh, das von der Kommandozeile aus aufgerufen werden kann.
+
+Angenommen es gibt die Datei test.txt mit Inhalt:
+```
+bbb eins
+ccc zwei
+aaa drei
+```
+Grundsätzlich kann das Skript mit einer Datei als Argument ausgeführt werden:
+```
+$ ./number.sh test.txt
+$ cat test.txt
+```
+```
+1 bbb eins
+2 ccc zwei
+3 aaa drei
+```
+Es werden die einzelnen Zeilen nummeriert (dafür kann das Tool nl verwendet werden). Achtung: Das Skript soll die Datei verändern, nicht ausgeben.
+
+Sollte die Datei nicht existieren, nicht lesbar (keine Leserechte) oder leer sein, soll ein entsprechender Fehlertext ausgegeben werden.
+
+**In number.sh**
+```sh
+
 ```
