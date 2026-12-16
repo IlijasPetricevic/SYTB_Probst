@@ -140,7 +140,22 @@ Es werden die einzelnen Zeilen nummeriert (dafür kann das Tool nl verwendet wer
 
 Sollte die Datei nicht existieren, nicht lesbar (keine Leserechte) oder leer sein, soll ein entsprechender Fehlertext ausgegeben werden.
 
-**In number.sh**
+**In number.sh:**
 ```sh
+#!/bin/bash
 
+if [ ! -f "$1" ]
+then
+	echo "Datei existiert nicht"
+elif [ ! -r "$1" ]
+then
+	echo "Datei nicht lesbar"
+elif [ ! -s "$1" ]
+then
+	echo "Datei ist leer"
+else
+	nl -ba "$1" > temp.txt
+	mv temp.txt "$1"
+fi
 ```
+
