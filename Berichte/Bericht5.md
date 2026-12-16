@@ -1,0 +1,5 @@
+- Fach: SYTB
+- Thema: [0601_if.md]https://github.com/HTL-Braunau-probst/SYTB-3-LAB-AHITS24/blob/main/0601_if.md
+- Name: Ilijas Petricevic
+- Klasse: 3AHITS
+- Datum der Übung (zu Beginn): 16.12.2026
